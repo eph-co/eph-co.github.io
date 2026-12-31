@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone permissions · Rodaje</title>
+<meta name="description" content="What Rodaje uses each permission for">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22%2315171C%22%2F%3E%0A%20%20%3Crect%20x%3D%22136%22%20y%3D%22123%22%20width%3D%2248%22%20height%3D%22272%22%20rx%3D%2210%22%20fill%3D%22%23F97316%22%2F%3E%0A%20%20%3Cpolygon%20points%3D%22200%2C273%20262%2C273%20374%2C395%20312%2C395%22%20fill%3D%22%23F97316%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22209%22%20r%3D%2292%22%20fill%3D%22%23F97316%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22209%22%20r%3D%2248%22%20fill%3D%22%2315171C%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22209%22%20r%3D%2214%22%20fill%3D%22%23F5F1EA%22%2F%3E%0A%3C%2Fsvg%3E%0A">
+<style>
+:root {
+  --bg: #f7f6f2; --card: #ffffff; --ink: #15171c; --muted: #5b6070; --line: #e4e1da;
+  --accent: #f97316; --accent-ink: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #15171c; --card: #1d2027; --ink: #f2f1ee; --muted: #a3a8b5; --line: #2c3039; --accent-ink: #fb923c; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
+header.brand { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+header.brand svg { width: 56px; height: 56px; flex: none; }
+header.brand h1 { margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.5px; }
+.tagline { margin: 0 0 24px; color: var(--muted); }
+h1.doc { font-size: 28px; line-height: 1.2; margin: 8px 0 16px; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent-ink); font-weight: 600; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px; margin: 16px 0; }
+.docs { list-style: none; padding: 0; margin: 0; }
+.docs li { padding: 14px 0; border-top: 1px solid var(--line); margin: 0; }
+.docs li:first-child { border-top: 0; }
+.docs span { display: block; color: var(--muted); font-size: 15px; }
+.back { display: inline-block; margin-bottom: 8px; }
+.other { color: var(--muted); font-size: 15px; }
+footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="./">← Rodaje</a>
+<p class="other"><a href="../permisos.html" hreflang="es-CO">Colombia</a> · <a href="es/permisos.html" hreflang="es-US">Estados Unidos (español)</a></p>
+<h1 class="doc">Phone permissions</h1>
+<p>Rodaje asks only for what it needs, and it asks you before using the camera or sending you notifications. If you deny a permission, the app keeps working without that feature.</p>
+<ul><li>Camera: to take photos of your receipts. It’s used only when you choose to take a photo.</li><li>Notifications: to remind you about maintenance and about your registration, insurance, and inspection. You can turn them off in your phone’s settings.</li><li>Run at startup and prevent the phone from sleeping: so scheduled reminders keep working after you restart your phone.</li><li>Internet and network status: used by Google Play’s parts of the app, as the Privacy Policy explains. Rodaje doesn’t send your entries over the internet.</li><li>Google Play billing: to buy a plan and check your purchase.</li><li>Files: Rodaje doesn’t ask for permission to see your files. To export, your phone opens its share menu and you choose where to save.</li><li>Automatic backup folder: if you turn it on, you pick a folder with Android’s file picker and Rodaje can use only that folder. When you turn the backup off, it stops using it.</li></ul>
+<footer>Rodaje’s legal texts for the United States, version 1, effective December 31, 2026. Contact: <a href="mailto:eph.com.co@gmail.com">eph.com.co@gmail.com</a>.</footer>
+</main>
+</body>
+</html>
